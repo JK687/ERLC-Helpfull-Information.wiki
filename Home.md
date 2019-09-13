@@ -2,7 +2,7 @@
 
 ## **Our site**
 
-[Our site](https://sites.google.com/view/lcinfo/codes-and-signals/liberty-county-universal-codes)
+[Our site](https://sites.google.com/view/lcinfo/home)
 
 ## **LC MAP**
 ![LC MAP]
